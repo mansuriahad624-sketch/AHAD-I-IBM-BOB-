@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Hyper-Local Supply Predictor</title>
+    <!-- Tailwind CSS for modern look -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-850 font-sans">
+
+    <!-- Top Navigation Bar -->
+    <nav class="bg-blue-600 text-white p-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-xl font-bold tracking-wide">AI Hyper-Local Supply Predictor</h1>
+            <span class="bg-blue-700 px-3 py-1 rounded text-sm font-semibold">Powered by IBM & BOB</span>
+        </div>
+    </nav>
+
+    <div class="container mx-auto my-8 px-4">
+        <!-- Main Dashboard Header -->
+        <div class="mb-8 p-6 bg-white rounded-xl shadow-sm border border-gray-200">
+            <h2 class="text-2xl font-bold text-gray-800 mb-2">સ્માર્ટ લોકલ ઇન્વેન્ટરી કંટ્રોલ</h2>
+            <p class="text-gray-600">હવામાન, લોકલ ઇવેન્ટ્સ અને IBM watsonx AI ના આધારે સપ્લાયનું આગોતરું અનુમાન.</p>
+        </div>
+
+        <!-- Three Column Grid Layout -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <!-- Box 1: Current Inventory Status -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-lg font-bold text-gray-700">લાઇવ ઇન્વેન્ટરી સ્ટેટસ</h3>
+                    <span class="h-3 w-3 rounded-full bg-green-500 animate-pulse"></span>
+                </div>
+                <hr class="border-gray-150 my-3">
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center">
+                        <span class="font-medium text-gray-650">દૂધ (Milk Packs)</span>
+                        <span class="bg-green-100 text-green-800 text-xs font-bold px-2.5 py-1 rounded">૧૫૦ नग (Safe)</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-medium text-gray-650">બ્રેડ (Bread Loaves)</span>
+                        <span class="bg-red-100 text-red-800 text-xs font-bold px-2.5 py-1 rounded">૧૨ नग (Low Stock)</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-medium text-gray-650">ચા પાવડર (Tea Powder)</span>
+                        <span class="bg-green-100 text-green-800 text-xs font-bold px-2.5 py-1 rounded">૪૫ नग (Safe)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box 2: AI Market Prediction Insights -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                <h3 class="text-lg font-bold text-gray-700 mb-4">🔮 IBM watsonx AI ફોરકાસ્ટ</h3>
+                <hr class="border-gray-150 my-3">
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded mb-4">
+                    <p class="text-sm font-semibold text-blue-800">હવામાન એલર્ટ:</p>
+                    <p class="text-xs text-blue-700 mt-1">આગામી અઠવાડિયે ભારે વરસાદની ૮૦% શક્યતા છે. ચા-કોફી અને ગરમ નાસ્તાની માગમાં ૨૫% વધારો થશે.</p>
+                </div>
+                <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded">
+                    <p class="text-sm font-semibold text-amber-800">સ્ટોક એલર્ટ:</p>
+                    <p class="text-xs text-amber-700 mt-1">બ્રેડનો સ્ટોક ઓછો છે અને માગ વધવાની છે. કૃપા કરીને સપ્લાય રી-ઓર્ડર કન્ફર્મ કરો.</p>
+                </div>
+            </div>
+
+            <!-- Box 3: BOB Smart Re-ordering Control -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-lg font-bold text-gray-700 mb-4">⚡ BOB ઓટોમેશન કંટ્રોલ</h3>
+                    <hr class="border-gray-150 my-3">
+                    <p class="text-sm text-gray-600 mb-4">જ્યારે પણ લાઈવ સ્ટોક ઓછો થશે, ત્યારે આ સિસ્ટમ ઓટોમેટિકલી હોલસેલરને ઓર્ડર ડ્રાફ્ટ મોકલી આપશે.</p>
+                </div>
+                <button onclick="alert('BOB Workflow Triggered: Order successfully sent to wholesaler!')" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition duration-200 shadow-md cursor-pointer text-center">
+                    Approve AI Recommended Order
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
